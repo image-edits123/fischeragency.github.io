@@ -3,150 +3,352 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Fischer Agency helps families protect their homes, loved ones, and financial futures with personalized life insurance guidance.">
-  <title>Fischer Agency | Protection for What Matters Most</title>
+  <title>Fischer Agency</title>
   <link rel="icon" href="icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link href="style.css" rel="stylesheet" type="text/css">
+  <!-- The style.css file controls the look of every page that links to it. -->
+  <link href="style.css" rel="stylesheet" type="text/css" media="all">
 </head>
 <body>
+
+  <!-- ============ HEADER & NAVIGATION ============ -->
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Fischer Agency home"><img src="logo8.png" alt="Fischer Agency"></a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="#mission">About</a>
-        <a href="#ourclients">Who We Help</a>
-        <a href="#services">Solutions</a>
-        <a href="#credentials">Credentials</a>
-        <a href="#carriers">Carriers</a>
-        <a class="nav-cta" href="#consultation">Book a Consultation <span>↗</span></a>
+      <a href="index.html" class="logo-container"><img src="logo8.png" alt="Fischer Agency"></a>
+
+      <nav class="navbar" aria-label="Main">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="#mission" class="nav-link">Our Mission</a>
+        <a href="#clients" class="nav-link">Our Clients</a>
+        <a href="#financial-services" class="nav-link">Financial Services</a>
+        <a href="#certifications" class="nav-link">Professional Certifications</a>
+        <a href="#carriers" class="nav-link">Our Product Carriers</a>
+        <a href="#book-session" class="nav-link nav-cta">Book A Free Session</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero" id="top">
-      <div class="hero-glow"></div>
-      <div class="hero-inner">
-        <div class="hero-copy reveal">
-          <span class="eyebrow"><span class="eyebrow-line"></span> PERSONALIZED LIFE INSURANCE GUIDANCE</span>
-          <h1>Protect what matters.<br><em>Plan for what’s next.</em></h1>
-          <p>Clear, thoughtful guidance to help protect your home, your family, and the future you’re building.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="https://calendly.com/davidfischer-agency/free-mortgage-protection-final-expense-consultation?hide_landing_page=1" target="_blank" rel="noopener noreferrer">Schedule a free consultation <span>↗</span></a>
-            <a class="text-link" href="#services">Explore our solutions <span>↓</span></a>
+
+    <!-- ============ OUR MISSION ============ -->
+    <section id="mission" class="section mission">
+      <div class="container mission-grid">
+
+
+        <div class="mission-text">
+          <h2 class="section-title animate-on-scroll fade-in-up">Our Mission</h2>
+
+          <p class="animate-on-scroll fade-in-up delay-3">Welcome to my website! My name is David Fischer, and I am an independent insurance broker at Fischer Agency, working alongside Monarch Insurance Associates in Columbia, Maryland. I help individuals, families, and business owners protect what they have worked hard for—their homes, vehicles, income, businesses, and the financial future of the people they love.</p>
+
+          <p class="animate-on-scroll fade-in-up delay-4">Because I am independent, I am not tied to a single company. I compare coverage from multiple top-rated carriers to find protection that fits your needs and your budget, and I take the time to explain your options in plain language so you can make confident decisions.</p>
+
+          <p class="animate-on-scroll fade-in-up delay-5">Whether you need life insurance, mortgage protection, final expense planning, coverage for your home, auto, or pets, or a custom policy for your commercial trucking operation, I am here to guide you every step of the way—today and as your needs change.</p>
+        </div>
+
+        <figure class="broker-photo animate-on-scroll scale-in delay-2">
+          <img src="newimage.png" alt="David Fischer, Independent Broker">
+          <figcaption>David Fischer, Independent Broker</figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+
+    <!-- ============ OUR CLIENTS ============ -->
+    <section id="clients" class="section clients">
+      <div class="container narrow">
+        <h2 class="section-title animate-on-scroll fade-in-up">Our Clients</h2>
+
+        <p class="animate-on-scroll fade-in-left delay-2">I work with a wide range of clients: homeowners and first-time homebuyers safeguarding their mortgage, families protecting their income and their children's future, seniors who want to leave money behind for their kids and avoid passing on funeral, burial, or cremation expenses, as well as drivers, renters, pet owners, and investors &amp; landlords protecting their rental properties.</p>
+
+        <p class="animate-on-scroll fade-in-left delay-3">I also partner with business owners—from owner/operators to growing fleets—to build commercial trucking policies tailored to how their operation actually runs, and I review every client's coverage over time so it keeps up with changes in their life or business.</p>
+
+        <p class="animate-on-scroll fade-in-left delay-4">If you're looking for clear guidance, transparent advice, and protection that actually makes sense for your situation, I'm here to help.</p>
+      </div>
+    </section>
+
+
+    <!-- ============ FINANCIAL SERVICES ============ -->
+    <section id="financial-services" class="section financial-services">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll fade-in-up">Financial Services</h2>
+
+        <div class="service-cards">
+          <article class="service-card animate-on-scroll fade-in-right delay-1">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M12 15.5s-3-1.8-3-4a1.6 1.6 0 0 1 3-.8 1.6 1.6 0 0 1 3 .8c0 2.2-3 4-3 4z"/></svg></div>
+            <h3 class="card-title">Life Insurance</h3>
+            <p> Life insurance is a financial safety net for your loved ones if something happens to you. It provides a lump-sum payment, called a death benefit, to help cover expenses like living costs, debts, or education. This ensures your family's financial stability during a difficult time.</p>
+            <h4 class="card-subtitle">Mortgage Protection</h4>
+            <p> Mortgage protection insurance (MPI) provides protection against financial disaster in case a breadwinner of the household dies before the mortgage is paid off. With your mortgage safety plan, if an unexpected accident or illness results in death or disability, the expenses can be taken care of.</p>
+          </article>
+
+          <article class="service-card animate-on-scroll fade-in-right delay-2">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></div>
+            <h3 class="card-title">Personal Insurance</h3>
+            <ul class="coverage-list">
+              <li>Auto</li>
+              <li>Renters</li>
+              <li class="has-qr">Pet
+                <a href="https://partnersolutions.nationwide.com/pet/monarchins" target="_blank" rel="noopener noreferrer" class="pet-qr">
+                  <img src="pet-qr.png" alt="QR code for a Nationwide pet insurance quote through Monarch Insurance">
+                </a>
+              </li>
+              <li>Home</li>
+              <li>Motorcycle</li>
+              <li>RV</li>
+              <li>Mobile Home</li>
+              <li>Rental Property</li>
+              <li>Personal Umbrella</li>
+            </ul>
+          </article>
+
+          <article class="service-card animate-on-scroll fade-in-right delay-3">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h12v10H2z"/><path d="M14 9h4l3 3.5V16h-7z"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></div>
+            <h3 class="card-title">Business Insurance</h3>
+            <h4 class="card-subtitle">Commercial Trucking</h4>
+            <p>We work with business owners large and small on custom commercial trucking insurance policies. Why custom? Your operation is unique, so you need a tailored policy that matches your current situation and can be modified when your situation changes. From owner/operators to fleets, we can help.</p>
+
+            <a href="commercial-trucking.html" class="read-more-btn">Continue reading</a>
+          </article>
+
+          <article class="service-card animate-on-scroll fade-in-right delay-4">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/><path d="M7.5 12h2.5l1.2-2.2 1.8 4.2 1.2-2h2.3"/></svg></div>
+            <h3 class="card-title">Living Benefits</h3>
+            <p> can also be added onto life insurance.  Some of our product carriers will pay a portion of your benefits while you are still alive.  These benefits can be used to access part of your life insurance if you're terminally or seriously ill. </p>
+          </article>
+
+          <article class="service-card animate-on-scroll fade-in-right delay-5">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4"/><path d="M4 20h16"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg></div>
+            <h3 class="card-title">Indexed Universal Life</h3>
+            <p> Indexed Universal Life insurance is a type of life insurance that offers both a death benefit and cash value growth tied to a market index. It allows for flexible premiums and potential for higher returns than traditional policies, without directly investing in the stock market. This can provide protection, growth, and access to funds during your lifetime.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ PROFESSIONAL CERTIFICATIONS ============ -->
+    <section id="certifications" class="section certifications">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll fade-in-up">Professional Certifications</h2>
+
+        <div class="certifications-grid">
+          <div class="broker-credentials animate-on-scroll fade-in-left delay-2">
+            <p>David Fischer a licensed life insurance broker authorized in multiple states, specializing in mortgage protection, seniors' end of life expenses. His focus is on providing transparent, education-based guidance tailored to each client's needs.</p>
+            <p class="npn"><i>National Producer Number (NPN): <b>21472787</b></i></p>
+            <img src="check.png" alt="" class="credential-badge">
           </div>
-          <div class="hero-proof"><span class="proof-mark">✓</span><span>Education-first advice. Coverage options built around you.</span></div>
+
+          <ul class="state-licenses animate-on-scroll fade-in-right delay-3">
+            <li><a href="arizona.pdf" target="_blank" rel="noopener noreferrer">Arizona Insurance License</a></li>
+            <li><a href="colorado.pdf" target="_blank" rel="noopener noreferrer">Colorado Insurance License</a></li>
+            <li><a href="georgia.pdf" target="_blank" rel="noopener noreferrer">Georgia Insurance License</a></li>
+            <li><a href="illinois.pdf" target="_blank" rel="noopener noreferrer">Illinois Insurance License</a></li>
+            <li><a href="iowa.pdf" target="_blank" rel="noopener noreferrer">Iowa Insurance License</a></li>
+            <li><a href="kansas.pdf" target="_blank" rel="noopener noreferrer">Kansas Insurance License</a></li>
+            <li><a href="maine.pdf" target="_blank" rel="noopener noreferrer">Maine Insurance License</a></li>
+            <li><a href="maryland.pdf" target="_blank" rel="noopener noreferrer">Maryland Insurance License</a></li>
+            <li><a href="michigan.pdf" target="_blank" rel="noopener noreferrer">Michigan Insurance License</a></li>
+            <li><a href="minnesota.pdf" target="_blank" rel="noopener noreferrer">Minnesota Insurance License</a></li>
+            <li><a href="missouri.pdf" target="_blank" rel="noopener noreferrer">Missouri Insurance License</a></li>
+            <li><a href="nebraska.pdf" target="_blank" rel="noopener noreferrer">Nebraska Insurance License</a></li>
+            <li><a href="newmexico.pdf" target="_blank" rel="noopener noreferrer">New Mexico Insurance License</a></li>
+            <li><a href="northcarolina.pdf" target="_blank" rel="noopener noreferrer">North Carolina Insurance License</a></li>
+            <li><a href="ohio.pdf" target="_blank" rel="noopener noreferrer">Ohio Insurance License</a></li>
+            <li><a href="southcarolina.pdf" target="_blank" rel="noopener noreferrer">South Carolina Insurance License</a></li>
+            <li><a href="southdakota.pdf" target="_blank" rel="noopener noreferrer">South Dakota Insurance License</a></li>
+            <li><a href="tennessee.pdf" target="_blank" rel="noopener noreferrer">Tennessee Insurance License</a></li>
+            <li><a href="texas.pdf" target="_blank" rel="noopener noreferrer">Texas Insurance License</a></li>
+            <li><a href="virginia.pdf" target="_blank" rel="noopener noreferrer">Virginia Insurance License</a></li>
+            <li><a href="washington.pdf" target="_blank" rel="noopener noreferrer">Washington Insurance License</a></li>
+            <li><a href="westvirginia.pdf" target="_blank" rel="noopener noreferrer">West Virginia Insurance License</a></li>
+            <li><a href="wisconsin.pdf" target="_blank" rel="noopener noreferrer">Wisconsin Insurance License</a></li>
+          </ul>
         </div>
-        <div class="hero-visual reveal reveal-delay">
-          <div class="portrait-frame"><img src="me2.png" alt="David Fischer, insurance broker"></div>
-          <div class="portrait-caption"><span class="caption-dot"></span><div><strong>David Fischer</strong><small>Licensed Life Insurance Broker</small></div></div>
-          <div class="hero-note"><span class="note-icon">✳</span><span>Confidence for<br>the road ahead.</span></div>
+      </div>
+    </section>
+
+
+    <!-- ============ OUR PRODUCT CARRIERS ============ -->
+    <section id="carriers" class="section carriers">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll fade-in-up">Our Product Carriers</h2>
+
+        <p class="carriers-intro animate-on-scroll fade-in-up delay-2">We work with numerous <i>top-rated</i> insurance carriers to provide you with the best options for your needs.</p>
+
+        <div class="carrier-logos">
+          <img src="pacificlife.png" alt="Pacific Life" class="animate-on-scroll scale-in delay-1">
+          <img src="bannerlife.png" alt="Banner Life" class="animate-on-scroll scale-in delay-2">
+          <img src="sammons.png" alt="North America Life Insurance Sammons" class="animate-on-scroll scale-in delay-3">
+          <img src="f&g.png" alt="F&G" class="animate-on-scroll scale-in delay-4">
+          <img src="logo-transamerica.png" alt="Transamerica" class="animate-on-scroll scale-in delay-5">
+          <img src="mutualofomaha.png" alt="Mutual of Omaha" class="animate-on-scroll scale-in delay-6">
+          <img src="NLG-logo.png" alt="National Life Group" class="animate-on-scroll scale-in delay-7">
         </div>
       </div>
-      <div class="hero-bottom"><span>FISCHER AGENCY</span><span>PROTECTION · EDUCATION · GUIDANCE</span></div>
     </section>
 
-    <section class="intro-section section-pad" id="mission">
-      <div class="section-kicker reveal">01 / OUR MISSION</div>
-      <div class="intro-grid">
-        <h2 class="section-heading reveal">A more confident<br><em>financial future</em><br>starts with a plan.</h2>
-        <div class="intro-copy reveal reveal-delay">
-          <p class="lead">At Fischer Agency, we specialize in mortgage protection and final expense planning for families and seniors age 55+.</p>
-          <p>My focus is helping people protect what they have worked hard for and ensuring their loved ones are financially secure—no matter what life brings.</p>
-          <p>We believe good decisions start with good information. That means taking the time to understand your goals, explain your options, and help you find coverage that fits your needs and budget.</p>
-          <a class="arrow-link" href="#consultation">Let’s talk about your goals <span>↗</span></a>
+
+    <!-- ============ BOOK A FREE SESSION ============ -->
+    <section id="book-session" class="section book-session">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll fade-in-up">Book A Free Session</h2>
+
+        <div class="booking-grid">
+          <div class="booking-details animate-on-scroll fade-in-left delay-2">
+            <p><b>Book a free session with us using <a href="https://calendly.com/davidfischer-agency/free-mortgage-protection-final-expense-consultation?hide_landing_page=1" target="_blank" rel="noopener noreferrer">Calendly (Click Me)</a></b></p>
+            <p>Book a free 60-minute 'Google Meet' call with me to learn about Mortgage Protection and Final Expense.</p>
+
+            <p><b>Contact</b>: <a href="mailto:dave@monarch-ins.com" rel="noopener noreferrer">dave@monarch-ins.com</a></p>
+
+            <h3 class="process-title">Our Process</h3>
+            <ol class="process-steps">
+              <li><b>Initial Consultation</b><span>We will discuss your current situation, goals, and concerns.</span></li>
+              <li><b>Financial Education</b><span>We will present to you academic information regarding the best financial and saving practices.</span></li>
+              <li><b>Personalized Analysis</b><span>We will analyze your needs and research the best options for you.</span></li>
+              <li><b>Recommendations and Implementation</b><span>We will present tailored solutions and help you implement them.</span></li>
+              <li><b>Ongoing Support</b><span>We will provide continued service and regular reviews of your plan.</span></li>
+            </ol>
+          </div>
+
+          <div class="booking-calendar animate-on-scroll fade-in-right delay-3">
+            <iframe src="https://calendly.com/davidfischer-agency/free-mortgage-protection-final-expense-consultation?hide_landing_page=1" title="Book a Session" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="audience-section section-pad" id="ourclients">
-      <div class="section-kicker light-kicker reveal">02 / WHO WE HELP</div>
-      <div class="audience-head reveal"><h2 class="section-heading">Protection for every<br><em>chapter of life.</em></h2><p>Whether you’re buying your first home or planning ahead for your family, we’ll help you understand the options available.</p></div>
-      <div class="audience-cards">
-        <article class="audience-card reveal"><span class="card-number">01</span><div class="card-icon">⌂</div><h3>Homeowners</h3><p>Explore ways to help safeguard your mortgage and the home your family depends on.</p></article>
-        <article class="audience-card reveal reveal-delay"><span class="card-number">02</span><div class="card-icon">↗</div><h3>First-time buyers</h3><p>Start your homeownership journey with a clearer understanding of protection options.</p></article>
-        <article class="audience-card reveal reveal-delay-2"><span class="card-number">03</span><div class="card-icon">◇</div><h3>Property investors</h3><p>Consider coverage designed around your investment properties and financial responsibilities.</p></article>
-        <article class="audience-card reveal reveal-delay-3"><span class="card-number">04</span><div class="card-icon">♡</div><h3>Seniors & families</h3><p>Plan for final expenses and help reduce the financial burden on the people you love.</p></article>
-      </div>
-      <p class="audience-footnote">Personalized solutions from established insurance carriers, guided by your goals and budget.</p>
-    </section>
 
-    <section class="services-section section-pad" id="services">
-      <div class="section-kicker reveal">03 / FINANCIAL SERVICES</div>
-      <div class="services-heading reveal"><h2 class="section-heading">Simple guidance.<br><em>Meaningful protection.</em></h2><p>Understand the purpose of each option and decide what makes sense for your circumstances.</p></div>
-      <div class="service-list">
-        <article class="service-item reveal"><div class="service-index">01</div><div><h3>Life Insurance</h3><p>Life insurance can provide a financial safety net for the people you care about. A death benefit may help loved ones manage living costs, outstanding debts, education expenses, and other financial needs.</p></div><span class="service-symbol">↗</span></article>
-        <article class="service-item reveal"><div class="service-index">02</div><div><h3>Living Benefits</h3><p>Some life insurance policies offer living-benefit features that may allow access to a portion of the policy’s benefit while you are living if certain qualifying health events occur. Availability and terms vary by policy.</p></div><span class="service-symbol">↗</span></article>
-        <article class="service-item reveal"><div class="service-index">03</div><div><h3>Indexed Universal Life</h3><p>Indexed Universal Life insurance combines a death benefit with cash value that may earn interest based in part on the performance of a market index, subject to policy terms, caps, and other limitations. It offers flexibility but is not a direct investment in the market.</p></div><span class="service-symbol">↗</span></article>
-      </div>
-      <p class="disclaimer">Product features, availability, costs, and guarantees vary by carrier and policy. This information is educational and is not an offer or recommendation to purchase a specific policy.</p>
-    </section>
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll fade-in-up">Contact</h2>
 
-    <section class="credentials-section section-pad" id="credentials">
-      <div class="section-kicker reveal">04 / PROFESSIONAL CREDENTIALS</div>
-      <div class="credentials-grid">
-        <div class="credentials-copy reveal"><h2 class="section-heading">Licensed to help.<br><em>Focused on you.</em></h2><p>David Fischer is a licensed life insurance broker authorized in multiple states, specializing in mortgage protection and seniors’ end-of-life expenses. His focus is on providing transparent, education-based guidance tailored to each client’s needs.</p><div class="npn"><span>National Producer Number</span><strong>21472787</strong></div><img class="credential-seal" src="check.png" alt="Professional licensing credential"></div>
-        <div class="license-panel reveal reveal-delay"><div class="license-panel-head"><span>LICENSE DIRECTORY</span><small>SELECT A STATE TO VIEW LICENSE</small></div><div class="license-grid">
-          <a href="arizona.pdf" target="_blank" rel="noopener noreferrer">Arizona <span>↗</span></a><a href="colorado.pdf" target="_blank" rel="noopener noreferrer">Colorado <span>↗</span></a>
-          <a href="georgia.pdf" target="_blank" rel="noopener noreferrer">Georgia <span>↗</span></a><a href="illinois.pdf" target="_blank" rel="noopener noreferrer">Illinois <span>↗</span></a>
-          <a href="iowa.pdf" target="_blank" rel="noopener noreferrer">Iowa <span>↗</span></a><a href="kansas.pdf" target="_blank" rel="noopener noreferrer">Kansas <span>↗</span></a>
-          <a href="maine.pdf" target="_blank" rel="noopener noreferrer">Maine <span>↗</span></a><a href="maryland.pdf" target="_blank" rel="noopener noreferrer">Maryland <span>↗</span></a>
-          <a href="michigan.pdf" target="_blank" rel="noopener noreferrer">Michigan <span>↗</span></a><a href="minnesota.pdf" target="_blank" rel="noopener noreferrer">Minnesota <span>↗</span></a>
-          <a href="missouri.pdf" target="_blank" rel="noopener noreferrer">Missouri <span>↗</span></a><a href="nebraska.pdf" target="_blank" rel="noopener noreferrer">Nebraska <span>↗</span></a>
-          <a href="newmexico.pdf" target="_blank" rel="noopener noreferrer">New Mexico <span>↗</span></a><a href="northcarolina.pdf" target="_blank" rel="noopener noreferrer">North Carolina <span>↗</span></a>
-          <a href="ohio.pdf" target="_blank" rel="noopener noreferrer">Ohio <span>↗</span></a><a href="southcarolina.pdf" target="_blank" rel="noopener noreferrer">South Carolina <span>↗</span></a>
-          <a href="southdakota.pdf" target="_blank" rel="noopener noreferrer">South Dakota <span>↗</span></a><a href="tennessee.pdf" target="_blank" rel="noopener noreferrer">Tennessee <span>↗</span></a>
-          <a href="texas.pdf" target="_blank" rel="noopener noreferrer">Texas <span>↗</span></a><a href="virginia.pdf" target="_blank" rel="noopener noreferrer">Virginia <span>↗</span></a>
-          <a href="washington.pdf" target="_blank" rel="noopener noreferrer">Washington <span>↗</span></a><a href="westvirginia.pdf" target="_blank" rel="noopener noreferrer">West Virginia <span>↗</span></a>
-          <a href="wisconsin.pdf" target="_blank" rel="noopener noreferrer">Wisconsin <span>↗</span></a>
-        </div></div>
-      </div>
-    </section>
+        <div class="contact-grid">
+          <div class="contact-details animate-on-scroll fade-in-left delay-2">
 
-    <section class="carriers-section section-pad" id="carriers">
-      <div class="section-kicker reveal">05 / OUR PRODUCT CARRIERS</div>
-      <div class="carriers-heading reveal"><h2 class="section-heading">Options from established<br><em>insurance carriers.</em></h2><p>We work with multiple insurance carriers to help compare available products and find an option that aligns with your needs.</p></div>
-      <div class="carrier-logos reveal"><img src="logo-transamerica.png" alt="Transamerica"><img src="corebridge.png" alt="Corebridge Financial"><img src="mutualofomaha.png" alt="Mutual of Omaha"><img src="NLG-logo.png" alt="National Life Group"><img src="amam group logo.png" alt="American Amicable"></div>
-    </section>
+            <div class="contact-block">
+              <h3 class="contact-heading">Email</h3>
+              <p><a href="mailto:dave@monarch-ins.com" rel="noopener noreferrer">dave@monarch-ins.com</a></p>
+            </div>
+            
+            <div class="contact-block">
+              <h3 class="contact-heading">Phone</h3>
+              <p><a href="tel://3013773158" rel="noopener noreferrer">(301) 377-3158</a></p>
+            </div>
 
-    <section class="consultation-section section-pad" id="consultation">
-      <div class="section-kicker light-kicker reveal">06 / TAKE THE NEXT STEP</div>
-      <div class="consultation-head reveal"><h2 class="section-heading">Let’s make a plan<br><em>that feels right.</em></h2><p>Book a complimentary 60-minute Google Meet conversation to discuss mortgage protection, final expense planning, and your questions.</p><a class="button button-light" href="https://calendly.com/davidfischer-agency/free-mortgage-protection-final-expense-consultation?hide_landing_page=1" target="_blank" rel="noopener noreferrer">Book your free session <span>↗</span></a></div>
-      <div class="consultation-grid">
-        <div class="process-panel reveal"><span class="process-label">WHAT TO EXPECT</span><h3>A straightforward process.</h3><ol><li><span>01</span><div><strong>Initial consultation</strong><p>Discuss your current situation, goals, and concerns.</p></div></li><li><span>02</span><div><strong>Financial education</strong><p>Review relevant information and understand your options.</p></div></li><li><span>03</span><div><strong>Personalized analysis</strong><p>Explore solutions based on your needs and budget.</p></div></li><li><span>04</span><div><strong>Recommendations</strong><p>Review potential coverage and next steps together.</p></div></li><li><span>05</span><div><strong>Ongoing support</strong><p>Get continued service and periodic plan reviews.</p></div></li></ol></div>
-        <div class="calendar-panel reveal reveal-delay"><div class="calendar-top"><span>BOOK A TIME</span><span class="calendar-dot"></span></div><iframe src="https://calendly.com/davidfischer-agency/free-mortgage-protection-final-expense-consultation?hide_landing_page=1" title="Schedule a free consultation with Fischer Agency" loading="lazy"></iframe></div>
+            <div class="contact-block">
+              <h3 class="contact-heading">Address</h3>
+              <address>
+                Monarch Insurance Associates<br>
+                10440 Little Patuxent Parkway, Suite 300<br>
+                Columbia, Maryland 21044
+              </address>
+              <div class="map-links">
+                <a href="https://maps.apple.com/?q=Monarch%20Insurance%20Associates&amp;address=10440%20Little%20Patuxent%20Parkway%2C%20Suite%20300%2C%20Columbia%2C%20MD%2021044" target="_blank" rel="noopener noreferrer">Apple Maps</a>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=10440%20Little%20Patuxent%20Parkway%2C%20Suite%20300%2C%20Columbia%2C%20MD%2021044" target="_blank" rel="noopener noreferrer">Google Maps</a>
+                <a href="https://waze.com/ul?q=10440%20Little%20Patuxent%20Parkway%2C%20Columbia%2C%20MD%2021044&amp;navigate=yes" target="_blank" rel="noopener noreferrer">Waze</a>
+                <a href="https://www.openstreetmap.org/search?query=10440%20Little%20Patuxent%20Parkway%2C%20Columbia%2C%20MD%2021044" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>
+              </div>
+            </div>
+
+            <div class="contact-block">
+              <h3 class="contact-heading">Office Hours</h3>
+              <table class="office-hours">
+                <tr><th scope="row">Monday–Thursday</th><td>10:00am–7:00pm</td></tr>
+                <tr><th scope="row">Friday</th><td>10:00am–5:00pm</td></tr>
+                <tr><th scope="row">Saturday</th><td>10:00am–1:00pm</td></tr>
+                <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+              </table>
+            </div>
+
+          </div>
+
+          <div class="contact-map animate-on-scroll fade-in-right delay-3">
+            <!-- Apple Maps (MapKit JS) draws here once MAPKIT_TOKEN is filled in below.
+                 Until then, a standard embedded map is shown so the section never looks empty. -->
+            <div id="apple-map" class="map-frame"></div>
+          </div>
+        </div>
       </div>
     </section>
+
   </main>
 
-  <footer class="site-footer"><div class="footer-main"><a class="footer-brand" href="#top"><img src="logo8.png" alt="Fischer Agency"></a><p>Helping you protect what matters<br>and plan with confidence.</p><a class="footer-email" href="mailto:davidfischer.agency@gmail.com">davidfischer.agency@gmail.com <span>↗</span></a></div><div class="footer-bottom"><span>© 2026 FISCHER AGENCY. ALL RIGHTS RESERVED.</span><a href="#top">BACK TO TOP ↑</a></div></footer>
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container"> © 2025 FISCHER AGENCY.  ALL RIGHTS RESERVED. </div>
+  </footer>
 
   <script>
-    const menuButton = document.querySelector('.menu-toggle');
-    const nav = document.querySelector('.main-nav');
-    menuButton.addEventListener('click', () => {
-      const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
-      menuButton.setAttribute('aria-expanded', String(!isOpen));
-      nav.classList.toggle('is-open', !isOpen);
+  // Scroll-triggered animation observer
+  const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('animated');
+        observer.unobserve(entry.target);
+      }
     });
-    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-      nav.classList.remove('is-open');
-      menuButton.setAttribute('aria-expanded', 'false');
-    }));
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
-    window.addEventListener('scroll', () => document.querySelector('.site-header').classList.toggle('scrolled', window.scrollY > 24));
+  }, observerOptions);
+
+  document.addEventListener('DOMContentLoaded', () => {
+    // Observe all elements with the animate-on-scroll class
+    document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+
+    // Header shadow once the page is scrolled
+    const header = document.querySelector('.site-header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+  });
   </script>
+
+  <!-- ============ CONTACT MAP (Apple Maps) ============ -->
+  <script src="https://cdn.apple-mapkit.com/mk/5.x.x/mapkit.core.js" crossorigin async
+          data-callback="initAppleMap" data-libraries="map,annotations,services"></script>
+  <script>
+  // Paste your MapKit JS token between the quotes to turn on the Apple Maps embed.
+  // Create one at developer.apple.com (Certificates, Identifiers & Profiles → Maps tokens),
+  // restricted to your website's domain.
+  const MAPKIT_TOKEN = '';
+
+  const OFFICE_NAME    = 'Monarch Insurance Associates';
+  const OFFICE_ADDRESS = '10440 Little Patuxent Parkway, Suite 300, Columbia, MD 21044';
+
+  function showFallbackMap() {
+    const box = document.getElementById('apple-map');
+    if (!box || box.querySelector('iframe')) return;
+    box.innerHTML = '<iframe title="Map to ' + OFFICE_NAME + '" loading="lazy" ' +
+      'referrerpolicy="no-referrer-when-downgrade" ' +
+      'src="https://maps.google.com/maps?q=' + encodeURIComponent(OFFICE_ADDRESS) +
+      '&z=15&output=embed"></iframe>';
+  }
+
+  window.initAppleMap = function () {
+    if (!MAPKIT_TOKEN) { showFallbackMap(); return; }
+    try {
+      mapkit.init({ authorizationCallback: done => done(MAPKIT_TOKEN) });
+      const map = new mapkit.Map('apple-map', { showsZoomControl: true, colorScheme: mapkit.Map.ColorSchemes.Light });
+      new mapkit.Geocoder().lookup(OFFICE_ADDRESS, (err, data) => {
+        if (err || !data.results.length) { showFallbackMap(); return; }
+        const place = data.results[0];
+        map.addAnnotation(new mapkit.MarkerAnnotation(place.coordinate, {
+          title: OFFICE_NAME, subtitle: 'Suite 300', color: '#0B2148'
+        }));
+        map.region = new mapkit.CoordinateRegion(place.coordinate, new mapkit.CoordinateSpan(0.008, 0.008));
+      });
+    } catch (e) { showFallbackMap(); }
+  };
+
+  // If no token is set, or Apple's script can't load, show the standard map.
+  if (!MAPKIT_TOKEN) document.addEventListener('DOMContentLoaded', showFallbackMap);
+  setTimeout(() => { if (typeof mapkit === 'undefined') showFallbackMap(); }, 6000);
+  </script>
+
 </body>
 </html>
